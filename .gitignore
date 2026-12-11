@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+!.env.example
+
+# Temporary / debug / test / seed scripts (not needed for production)
+tmp/
+
+# Validation baselines
+backend/validation_baselines/
+
+# TLS material
+backend/certs/
+
+# Logs
+*.log
